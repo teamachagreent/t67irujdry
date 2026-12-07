@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I give the best I have to him/her; it’s real.</title>
+
+  <style>
+    body {
+      background-color: #000;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: sans-serif;
+    }
+
+    .video-container {
+      width: 90%;
+      max-width: 600px;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="video-container">
+  <video autoplay loop playsinline controls poster="https://cdn.aceimg.com/Ubb6Lripf.png">
+    <source src="https://cdn2.videy.co/dPcfO3F51.mp4" type="video/mp4">
+  </video>
+<div style="text-align:center; margin:30px 0;">
+    <a id="ad-link"
+       href="https://cdn2.videy.co/YhN6n4121.mp4"
+       target="_blank"
+       style="display:inline-flex;
+              align-items:center;
+              gap:10px;
+              background:#000;
+              color:#fff;
+              font-size:20px;
+              font-weight:bold;
+              padding:16px 28px;
+              border-radius:8px;
+              text-decoration:none;
+              box-shadow:0 0 15px rgba(255,255,255,.8);
+              animation:blink 1.5s infinite;">
+    </a>
+</div>
+
+<style>
+@keyframes blink{
+    0%,100%{box-shadow:0 0 15px rgba(255,255,255,.8);}
+    50%{box-shadow:0 0 25px rgba(255,255,255,1);}
+}
+</style>
+
+<script>
+const texts = [
+    "▶️︎ Full Length Video",
+    "▶️︎ Watch Now",
+    "▶️︎ See More Video",
+    "▶️︎ Full HD Video"
+];
+
+document.getElementById("ad-link").textContent =
+    texts[Math.floor(Math.random() * texts.length)];
+</script>
+</div>
